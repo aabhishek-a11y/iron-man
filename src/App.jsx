@@ -432,7 +432,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© 2026 LAADNIO. All Rights Reserved.</p>
+        <p>© 2026 sparcogit. All Rights Reserved.</p>
         <p>Designed for a better shopping experience.</p>
       </div>
     </footer>
