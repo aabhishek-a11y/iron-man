@@ -5,7 +5,7 @@
   --dark: #171714;
   --text: #292923;
   --muted: #85857c;
-  --cream: #f8f7f2;
+  --cream: #000000;
   --white: #ffffff;
   --orange: #d77a42;
   --light-orange: #f2e4d8;
@@ -21,13 +21,19 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  background: #000000;
 }
 
 body {
   font-family: 'DM Sans', sans-serif;
   color: var(--text);
-  background: var(--cream);
+  background: #000000;
   overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  background: #000000;
 }
 
 button,
@@ -61,7 +67,7 @@ button {
   width: 100%;
   min-height: 100vh;
   overflow: hidden;
-  background: var(--cream);
+  background: #000000;
 }
 
 /* HEADER */
@@ -74,7 +80,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  background: rgba(248, 247, 242, 0.96);
+  background: rgba(0, 0, 0, 0.96);
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -86,7 +92,7 @@ button {
   font-size: 29px;
   font-weight: 800;
   letter-spacing: -2px;
-  color: var(--dark);
+  color: #ffffff;
   white-space: nowrap;
 }
 
@@ -124,7 +130,7 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: white;
+  background: #111111;
   border: 1px solid var(--border);
   border-radius: 30px;
 }
@@ -203,7 +209,7 @@ button {
   font-weight: 700;
   line-height: 1.05;
   letter-spacing: -3px;
-  color: var(--dark);
+  color: #ffffff;
 }
 
 .hero-content h1 span {
@@ -268,7 +274,7 @@ button {
 .hero-stats strong {
   font-family: 'Playfair Display', serif;
   font-size: 24px;
-  color: var(--dark);
+  color: #ffffff;
 }
 
 .hero-stats small {
@@ -371,7 +377,7 @@ button {
   margin-top: 12px;
   font-family: 'Playfair Display', serif;
   font-size: clamp(30px, 4vw, 43px);
-  color: var(--dark);
+  color: #ffffff;
   font-weight: 600;
 }
 
@@ -390,7 +396,7 @@ button {
 /* CATEGORY SECTION */
 
 .categories {
-  background: white;
+  background: #000000;
 }
 
 .category-grid {
@@ -479,7 +485,8 @@ button {
 
 .product-card {
   min-width: 0;
-  background: white;
+  background: #111111;
+  border: 1px solid #242424;
   transition: 0.3s;
 }
 
@@ -570,7 +577,7 @@ button {
   margin-top: 8px;
   font-size: 14px;
   font-weight: 700;
-  color: var(--dark);
+  color: #ffffff;
 }
 
 .product-rating {
@@ -592,7 +599,7 @@ button {
 
 .price-row strong {
   font-size: 16px;
-  color: var(--dark);
+  color: #ffffff;
 }
 
 .price-row del {
@@ -613,7 +620,7 @@ button {
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: 440px;
-  background: #eee5da;
+  background: #111111;
 }
 
 .promo-content {
@@ -629,7 +636,7 @@ button {
   font-family: 'Playfair Display', serif;
   font-size: clamp(35px, 4vw, 55px);
   line-height: 1.15;
-  color: var(--dark);
+  color: #ffffff;
 }
 
 .promo-content p {
@@ -762,7 +769,7 @@ button {
     flex-direction: column;
     align-items: flex-start;
     gap: 22px;
-    background: var(--cream);
+    background: #000000;
     border-bottom: 1px solid var(--border);
   }
 
